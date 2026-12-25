@@ -1,8 +1,8 @@
 {
-  "time": "2026-12-24 21:43:44",
+  "time": "2026-12-25 21:49:30",
   "output_dir": "/home/runner/work/tvbox-api-backup/tvbox-api-backup/ry",
   "total": 8,
-  "success": 5,
+  "success": 4,
   "items": [
     {
       "name": "潇洒下载",
@@ -13,8 +13,9 @@
     {
       "name": "奇奇下载",
       "url": "http://bd.qiqiv.cn/666.json",
-      "file": "./ry/奇奇下载.json",
-      "ok": true
+      "file": null,
+      "ok": false,
+      "error": "all failed: HTTPConnectionPool(host='bd.qiqiv.cn', port=80): Max retries exceeded with url: /666.json (Caused by ConnectTimeoutError(<HTTPConnection(host='bd.qiqiv.cn', port=80) at 0x7fe139267090>, 'Connection to bd.qiqiv.cn timed out. (connect timeout=20)'))"
     },
     {
       "name": "菠菜园下载",
@@ -35,7 +36,7 @@
       "url": "https://raw.gitcode.com/qihao/qihaoyyds/raw/main/版本.json",
       "file": null,
       "ok": false,
-      "error": "all failed: HTTP 418"
+      "error": "all failed: HTTPConnectionPool(host='raw.gitcode.com', port=80): Max retries exceeded with url: /qihao/qihaoyyds/raw/main/%E7%89%88%E6%9C%AC.json (Caused by ConnectTimeoutError(<HTTPConnection(host='raw.gitcode.com', port=80) at 0x7fe139088850>, 'Connection to raw.gitcode.com timed out. (connect timeout=20)'))"
     },
     {
       "name": "天神下载",
